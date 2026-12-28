@@ -1,83 +1,76 @@
-# Makarious-Mesbeh-AI-Data-Scientist
 
-<h1 align="center">Hi , I'm Makarious Mesbeh</h1>
-<h3 align="center">AI & Data Scientist | Python | Machine Learning | Data Analysis</h3>
+# Makarious Mesbeh
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/makarios-mesbh">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/Mak20048">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
+AI & Data Scientist | Python · Machine Learning · Data Analysis
 
----
+AI & Data Science graduate based in Egypt. I build practical data science and machine learning projects, working across data preprocessing, exploratory data analysis, feature engineering, model development, and evaluation.
 
-###  About Me
+My focus is on transforming raw data into meaningful insights and developing data-driven solutions. I believe in understanding the problem, evaluating results carefully, and documenting what each project achieves and where it can improve.
 
-- AI & Data Science Graduate.
-- Interested in Data Analysis, Machine Learning, and Artificial Intelligence.
-- Working with Python and its Data Science ecosystem.
-- Building practical Machine Learning projects and data-driven solutions.
-- Continuously learning and improving my technical skills.
-- Based in Egypt.
+## Selected Work
 
-### Technical Skills
+[**Traffic Prediction – Improved**](https://github.com/Mak20048/Traffic-Prediction-ML-Improved)
+
+A machine learning project focused on predicting traffic volume using the Metro Interstate Traffic Volume dataset.
+
+I worked on data preprocessing, feature engineering, model training, and performance evaluation. Several regression models were compared, including Linear Regression, Random Forest, KNN, Decision Tree, SVR, and AdaBoost, alongside Stacking.
+
+The Stacking model achieved:
+- Test R²: 0.9631
+- Test MAE: 227.52
+- Test RMSE: 380.35
+
+Developed as part of the NTI Creativa Hub – Machine Learning for Data Science program.
+
+## Other Projects
+
+- **Graduation Project – RAG Data Preparation:** Worked on OCR-based document processing and knowledge-base preparation for a Retrieval-Augmented Generation project. Processed scanned Arabic and English physics documents using Tesseract OCR and OpenCV, producing structured datasets for downstream RAG development.
+
+- **Student Performance Analysis:** Explored student performance data through data analysis and visualization to identify patterns and relationships in academic outcomes.
+
+- **Data Visualization Dashboard:** Built an interactive Streamlit dashboard for data exploration and visualization.
+
+- **Education Management System:** Developed a database project using SQL Server, focusing on database structure and data management.
+
+- **Web Scraping Projects:** Practiced collecting and extracting structured information from web sources using Python.
+
+## Technical Stack
 
 **Programming & Data Analysis**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+Python · SQL · Pandas · NumPy
 
-**Machine Learning & Visualization**
+**Machine Learning**
 
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+Scikit-learn · Regression · Classification · Ensemble Learning · Feature Engineering · Model Evaluation
 
-###  Featured Projects
+**Data Visualization**
 
-**1. Traffic Prediction – Improved**
+Matplotlib · Seaborn · Plotly · Streamlit · Power BI
 
-Machine Learning project for traffic volume prediction using data preprocessing, feature engineering, regression models, and ensemble learning.
+**Tools & Environment**
 
-[View Repository](https://github.com/Mak20048/Traffic-Prediction-ML-Improved)
+Jupyter Notebook · Google Colab · Git · GitHub · SQL Server
 
-**2. Traffic Prediction**
+## Education & Training
 
-Traffic volume prediction using regression models and Machine Learning techniques.
+**B.Sc. in Artificial Intelligence & Data Science**
 
-[View Repository](https://github.com/Mak20048/Traffic-Prediction)
+Beni Suef National University, Egypt · 2026
 
-**3. NTI Machine Learning**
+**DEPI – AI & Data Science | Data Scientist Track**
 
-Machine Learning tasks and practical implementations.
+Ministry of Communications and Information Technology (MCIT), Egypt.
 
-[View Repository](https://github.com/Mak20048/NTI-ML)
+**NTI Creativa – Machine Learning for Data analysis**
 
-**4. NTI Tasks**
+National Telecommunication Institute (NTI), Egypt.
+.
 
-Python programming and technical exercises.
+## Links
 
-[View Repository](https://github.com/Mak20048/NTI_TASKS)
-
-### GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mak20048&show_icons=true&theme=tokyonight" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mak20048&layout=compact&theme=tokyonight" height="165"/>
-</p>
+[GitHub](https://github.com/Mak20048) · [LinkedIn](https://www.linkedin.com/in/makarios-mesbh/)
 
 ---
 
-###  Let's Connect
-
-- LinkedIn: https://www.linkedin.com/in/makarios-mesbh
-- GitHub: https://github.com/Mak20048
-
-<p align="center">
-  <i>Turning data into insights and ideas into solutions.</i>
-</p>
+*Building practical solutions with data, code, and curiosity.*
