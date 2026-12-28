@@ -1,6 +1,6 @@
 # Makarious-Mesbeh-AI-Data-Scientist
 
-<h1 align="center">Hi 👋, I'm Makarious Mesbeh</h1>
+<h1 align="center">Hi , I'm Makarious Mesbeh</h1>
 <h3 align="center">AI & Data Scientist | Python | Machine Learning | Data Analysis</h3>
 
 <p align="center">
@@ -14,16 +14,16 @@
 
 ---
 
-### 👨‍💻 About Me
+###  About Me
 
-- 🎓 AI & Data Science Graduate.
-- 📊 Interested in Data Analysis, Machine Learning, and Artificial Intelligence.
-- 🐍 Working with Python and its Data Science ecosystem.
-- 🤖 Building practical Machine Learning projects and data-driven solutions.
-- 📚 Continuously learning and improving my technical skills.
-- 🌍 Based in Egypt.
+- AI & Data Science Graduate.
+- Interested in Data Analysis, Machine Learning, and Artificial Intelligence.
+- Working with Python and its Data Science ecosystem.
+- Building practical Machine Learning projects and data-driven solutions.
+- Continuously learning and improving my technical skills.
+- Based in Egypt.
 
-### 🛠️ Technical Skills
+### Technical Skills
 
 **Programming & Data Analysis**
 
@@ -38,7 +38,7 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 **1. Traffic Prediction – Improved**
 
@@ -64,7 +64,7 @@ Python programming and technical exercises.
 
 [View Repository](https://github.com/Mak20048/NTI_TASKS)
 
-### 📊 GitHub Statistics
+### GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Mak20048&show_icons=true&theme=tokyonight" height="165"/>
@@ -73,7 +73,7 @@ Python programming and technical exercises.
 
 ---
 
-### 🤝 Let's Connect
+###  Let's Connect
 
 - LinkedIn: https://www.linkedin.com/in/makarios-mesbh
 - GitHub: https://github.com/Mak20048
